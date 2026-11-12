@@ -1,3 +1,6 @@
+# THIS REPOSITORY HAS BEEN ARCHIVED
+Please refer to the main [LittleKt](https://github.com/littlektframework/littlekt) repository [examples](https://github.com/littlektframework/littlekt/tree/master/examples/src/commonMain/kotlin/com/littlekt/examples/) project.
+
 # LittleKt-Samples
 
 Samples of various features of [LittleKt](https://github.com/littlektframework/littlekt).
